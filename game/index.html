@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEBELL LABYRINTH — ring the drowned bells to hold back the tide, or the flood seals the exit — 48 mazes · 12 districts · 9 sentries · 4 endings</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #050a10; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block;
+    touch-action: none;
+    cursor: pointer;
+  }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Tidebell Labyrinth: explore a flooded maze, ring the drowned bells to hold back the rising tide and unlock the exit gate, chart the fog-of-war map, and escape against the clock"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
